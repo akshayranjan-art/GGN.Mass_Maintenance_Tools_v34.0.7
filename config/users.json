@@ -1,0 +1,243 @@
+{
+ "_help": "Starting users only. After the first run, manage users from the Control Room. id = Employee ID (optional, lets the user sign in with it).",
+ "users": [
+  {
+   "msid": "aranja14",
+   "name": "AKSHAY RANJAN",
+   "id": "001328467",
+   "role": "Admin",
+   "active": true
+  },
+  {
+   "msid": "ksing49",
+   "name": "KSING49",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "nkumar14",
+   "name": "NKUMAR14",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "rkathaya",
+   "name": "RKATHAYA",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "drana10",
+   "name": "DRANA10",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "k1014",
+   "name": "K1014",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "sshukla9",
+   "name": "SSHUKLA9",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "skuma448",
+   "name": "SKUMA448",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "d1028",
+   "name": "D1028",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "pkar1",
+   "name": "PKAR1",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "smishr84",
+   "name": "SMISHR84",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "avarshn4",
+   "name": "AVARSHN4",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "nrastog3",
+   "name": "NRASTOG3",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "wkhan15",
+   "name": "WKHAN15",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "ssing942",
+   "name": "SSING942",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "nsoni16",
+   "name": "NSONI16",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "abhati37",
+   "name": "ABHATI37",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "v206",
+   "name": "V206",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "s568",
+   "name": "S568",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "nchauh28",
+   "name": "NCHAUH28",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "nmalik16",
+   "name": "NMALIK16",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "psahai2",
+   "name": "PSAHAI2",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "a506",
+   "name": "A506",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "mtakhelc",
+   "name": "MTAKHELC",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "lsingh60",
+   "name": "LSINGH60",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "mkaur77",
+   "name": "MKAUR77",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "schau139",
+   "name": "SCHAU139",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "schau140",
+   "name": "SCHAU140",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "jsing298",
+   "name": "JSING298",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "ysaini3",
+   "name": "YSAINI3",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "j93",
+   "name": "J93",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "rnirwan",
+   "name": "RNIRWAN",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "karunima",
+   "name": "KARUNIMA",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  },
+  {
+   "msid": "p1046",
+   "name": "P1046",
+   "id": "",
+   "role": "Employee",
+   "active": true
+  }
+ ]
+}

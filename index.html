@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mass Maintenance Tools · v34.0.7 · OPTUM Alpha NextGen Eclipse</title>
+<script>
+/* protection: F12, Ctrl+U, Ctrl+Shift+I/J/C, Ctrl+S/P, right-click, copy (admin PC = open) */
+(function(){
+  function ls(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function on(){return ls("ak_dev_ok")!=="1"}
+  function inField(t){return !!t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT")}
+  document.addEventListener("contextmenu",function(e){if(on())e.preventDefault()},true);
+  document.addEventListener("keydown",function(e){
+    if(!on())return;
+    var k=String(e.key||"").toUpperCase(),c=e.ctrlKey||e.metaKey;
+    var bad=k==="F12"||(c&&e.shiftKey&&"IJCK".indexOf(k)>=0&&k.length===1)||(c&&(k==="U"||k==="S"||k==="P"))||(c&&(k==="C"||k==="X"||k==="A")&&!inField(e.target));
+    if(bad){e.preventDefault();e.stopPropagation();return false}
+  },true);
+  ["copy","cut","dragstart","selectstart"].forEach(function(ev){document.addEventListener(ev,function(e){if(on()&&!inField(e.target))e.preventDefault()},true)});
+})();
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-globe="gate">
+<canvas id="globe"></canvas>
+<div class="spk hidden" id="spk"><div class="ico">ANNOUNCEMENT</div><div class="lane" id="spkLane"><div class="run" id="spkRun"></div></div></div>
+
+<!-- ================= SIGN IN ================= -->
+<section class="gate" id="gate">
+  <img class="logo" src="assets/logo.png" alt="OPTUM Alpha NextGen Eclipse" draggable="false">
+  <div class="geo"><i></i>GURUGRAM · 28.46°N 77.03°E</div>
+  <div class="head">
+    <div class="kick">WELCOME TO PCRL</div>
+    <h1>MASS <span>MAINTENANCE</span> <em>TOOLS</em></h1>
+    <div class="ver">NDB CONTRACT LINES · <span data-ver>v34.0.7</span></div>
+  </div>
+  <div class="card" id="vLogin">
+    <label for="lId">MSID OR EMPLOYEE ID</label>
+    <div class="row">
+      <div class="in"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8fb4ff" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg><input id="lId" placeholder="e.g. aranja14 or 001328467" autocomplete="off" spellcheck="false"></div>
+      <button class="btn" id="bLogin">SIGN IN →</button>
+    </div>
+    <div class="pw hidden" id="pwBox">
+      <label for="lPass">ADMIN PASSWORD</label>
+      <div class="in"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffb35c" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="lPass" type="password" placeholder="Password" autocomplete="off"><span class="eye" id="eye">SHOW</span></div>
+    </div>
+    <label class="chk"><input type="checkbox" id="lRem" checked> Keep me signed in on this computer</label>
+    <div class="err" id="lErr"></div>
+    <div class="note" id="lead">No password needed. Your copy is locked to your MSID and works for <b><span data-days>5</span> days</b>.</div>
+  </div>
+  <div class="card hidden" id="vNew">
+    <label>SET YOUR ADMIN PASSWORD</label>
+    <p class="note">First admin sign-in: choose your own password (at least 8 characters).</p>
+    <div class="in"><input id="nP1" type="password" placeholder="New password" autocomplete="off"></div>
+    <div class="in"><input id="nP2" type="password" placeholder="Confirm password" autocomplete="off"></div>
+    <div class="err" id="nErr"></div>
+    <button class="btn wide" id="bNew">SAVE PASSWORD</button>
+  </div>
+  <div class="tag">ONE ID · ONE COPY · <span data-days>5</span> DAYS</div>
+  <div class="foot">OPTUM · Alpha NextGen Eclipse · Portal valid till <span data-till>31 Dec 2030</span></div>
+</section>
+
+<!-- ================= INSIDE ================= -->
+<section class="app hidden" id="app">
+  <div class="bar">
+    <img src="assets/logo.png" alt="" draggable="false">
+    <div class="nm">MASS MAINTENANCE TOOLS<small>OPTUM · ALPHA NEXTGEN ECLIPSE</small></div>
+    <span class="pill v" data-ver>v34.0.7</span>
+    <div class="sp"></div>
+    <a class="pill cr hidden" id="crLink" target="_blank" rel="noopener">⚙ Control Room</a>
+    <span class="pill" id="who"></span>
+    <button class="pill out" id="bLogout">Sign out</button>
+  </div>
+  <div class="main">
+    <div class="dl">
+      <div class="kick">YOUR PERSONAL COPY</div>
+      <h2>Download Mass Maintenance Tools</h2>
+      <p>A fresh workbook is created for <b id="heroMsid"></b> and locked to that MSID. Copying, renaming or moving the file does not extend it.</p>
+      <div class="dlrow">
+        <button class="btn big" id="bDl">⬇ DOWNLOAD EXCEL</button>
+        <div class="box"><small>VALID FOR</small><b><span data-days>5</span> days</b></div>
+        <div class="box"><small>EXPIRES ON</small><b id="mExp">—</b></div>
+      </div>
+      <div class="err" id="dErr"></div>
+      <div class="valid" id="valid"></div>
+    </div>
+    <div class="steps">
+      <div class="s"><i>1</i><div><b>Download</b><span>Click Download Excel. If Windows blocks it: right-click the file › Properties › tick Unblock › OK.</span></div></div>
+      <div class="s"><i>2</i><div><b>Enable content</b><span>Open the file and click Enable Content in the yellow bar.</span></div></div>
+      <div class="s"><i>3</i><div><b>Sign in to NDB</b><span>Open PCOMM and sign in to the NDB Provider Sub-System. Note the session letter (A, B…).</span></div></div>
+      <div class="s"><i>4</i><div><b>Run</b><span>Enter an MPIN and press Run Search. Then use Get Details, Add Line, Term Line or Audit.</span></div></div>
+    </div>
+  </div>
+  <div class="foot">© Akshay Ranjan · PCRL &nbsp;|&nbsp; OPTUM · Alpha NextGen Eclipse &nbsp;|&nbsp; Mass Maintenance Tools <span data-ver>v34.0.7</span></div>
+</section>
+<div class="toast" id="toast"></div>
+<script src="js/globe.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
